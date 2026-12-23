@@ -50,7 +50,7 @@ What they do support is a shorter path from a wrong "done" to a stop.
 
 - A failed test stayed a fail. On one private port the server did not start. That log was kept. The slice was not called done.
 - A wrong claim about the code was checked against the code. A note said a cache was kept per level. The code had one static field.
-- A builder was stopped after a long run that had not edited a file. The next brief was shorter, and the work edited the tree.
+- A builder was stopped after a long run that had not edited a file. The next order was a shorter brief, and it had to edit the tree before more talk.
 - In an early mission the builder's own tool count was about half the count the harness recorded. The ledger kept the harness count.
 - Separate repositories could be built at the same time. The Fire TV work did that. Shared files could not, and they were not forced into parallel edits.
 - Small page changes used one written check, then a local commit of only the named files.
