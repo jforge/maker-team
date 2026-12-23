@@ -1,0 +1,11 @@
+# Editor files.
+.idea/
+*.iml
+
+# Local notes. They are not part of the public repository.
+x.txt
+fill-this-room.jpeg
+create-article.py
+maker-team.md
+images/*.jpg
+images/makers-team-poster-portraits.png
